@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AuthServiceAngel.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5a6acf8b2c4f4b9263a9df42293759827844ec11")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+385d97864487d213ec79e9882b081fa98317ad78")]
 [assembly: System.Reflection.AssemblyProductAttribute("AuthServiceAngel.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AuthServiceAngel.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

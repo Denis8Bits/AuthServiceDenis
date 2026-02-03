@@ -22,3 +22,15 @@ C:\AuthServiceAngel\src\AuthServiceAngel.Domain\obj\Debug\net8.0\AuthServiceAnge
 C:\AuthServiceAngel\src\AuthServiceAngel.Domain\obj\Debug\net8.0\refint\AuthServiceAngel.Domain.dll
 C:\AuthServiceAngel\src\AuthServiceAngel.Domain\obj\Debug\net8.0\AuthServiceAngel.Domain.pdb
 C:\AuthServiceAngel\src\AuthServiceAngel.Domain\obj\Debug\net8.0\ref\AuthServiceAngel.Domain.dll
+C:\Users\Informatica\Documents\AuthServiceAngel\src\AuthServiceAngel.Domain\bin\Debug\net8.0\AuthServiceAngel.Domain.deps.json
+C:\Users\Informatica\Documents\AuthServiceAngel\src\AuthServiceAngel.Domain\bin\Debug\net8.0\AuthServiceAngel.Domain.dll
+C:\Users\Informatica\Documents\AuthServiceAngel\src\AuthServiceAngel.Domain\bin\Debug\net8.0\AuthServiceAngel.Domain.pdb
+C:\Users\Informatica\Documents\AuthServiceAngel\src\AuthServiceAngel.Domain\obj\Debug\net8.0\AuthServiceAngel.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Informatica\Documents\AuthServiceAngel\src\AuthServiceAngel.Domain\obj\Debug\net8.0\AuthServiceAngel.Domain.AssemblyInfoInputs.cache
+C:\Users\Informatica\Documents\AuthServiceAngel\src\AuthServiceAngel.Domain\obj\Debug\net8.0\AuthServiceAngel.Domain.AssemblyInfo.cs
+C:\Users\Informatica\Documents\AuthServiceAngel\src\AuthServiceAngel.Domain\obj\Debug\net8.0\AuthServiceAngel.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Informatica\Documents\AuthServiceAngel\src\AuthServiceAngel.Domain\obj\Debug\net8.0\AuthServiceAngel.Domain.sourcelink.json
+C:\Users\Informatica\Documents\AuthServiceAngel\src\AuthServiceAngel.Domain\obj\Debug\net8.0\AuthServiceAngel.Domain.dll
+C:\Users\Informatica\Documents\AuthServiceAngel\src\AuthServiceAngel.Domain\obj\Debug\net8.0\refint\AuthServiceAngel.Domain.dll
+C:\Users\Informatica\Documents\AuthServiceAngel\src\AuthServiceAngel.Domain\obj\Debug\net8.0\AuthServiceAngel.Domain.pdb
+C:\Users\Informatica\Documents\AuthServiceAngel\src\AuthServiceAngel.Domain\obj\Debug\net8.0\ref\AuthServiceAngel.Domain.dll

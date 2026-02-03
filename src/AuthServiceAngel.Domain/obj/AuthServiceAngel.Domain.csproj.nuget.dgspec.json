@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\AuthServiceAngel\\src\\AuthServiceAngel.Domain\\AuthServiceAngel.Domain.csproj": {}
+    "C:\\Users\\Informatica\\Documents\\AuthServiceAngel\\src\\AuthServiceAngel.Domain\\AuthServiceAngel.Domain.csproj": {}
   },
   "projects": {
-    "C:\\AuthServiceAngel\\src\\AuthServiceAngel.Domain\\AuthServiceAngel.Domain.csproj": {
+    "C:\\Users\\Informatica\\Documents\\AuthServiceAngel\\src\\AuthServiceAngel.Domain\\AuthServiceAngel.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\AuthServiceAngel\\src\\AuthServiceAngel.Domain\\AuthServiceAngel.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Informatica\\Documents\\AuthServiceAngel\\src\\AuthServiceAngel.Domain\\AuthServiceAngel.Domain.csproj",
         "projectName": "AuthServiceAngel.Domain",
-        "projectPath": "C:\\AuthServiceAngel\\src\\AuthServiceAngel.Domain\\AuthServiceAngel.Domain.csproj",
+        "projectPath": "C:\\Users\\Informatica\\Documents\\AuthServiceAngel\\src\\AuthServiceAngel.Domain\\AuthServiceAngel.Domain.csproj",
         "packagesPath": "C:\\Users\\Informatica\\.nuget\\packages\\",
-        "outputPath": "C:\\AuthServiceAngel\\src\\AuthServiceAngel.Domain\\obj\\",
+        "outputPath": "C:\\Users\\Informatica\\Documents\\AuthServiceAngel\\src\\AuthServiceAngel.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Informatica\\AppData\\Roaming\\NuGet\\NuGet.Config"

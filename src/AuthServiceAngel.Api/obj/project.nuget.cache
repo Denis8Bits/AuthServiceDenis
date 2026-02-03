@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "FAv415UYmxQ=",
+  "dgSpecHash": "nm6qKFKlzsk=",
   "success": true,
-  "projectFilePath": "C:\\AuthServiceAngel\\src\\AuthServiceAngel.Api\\AuthServiceAngel.Api.csproj",
+  "projectFilePath": "C:\\Users\\Informatica\\Documents\\AuthServiceAngel\\src\\AuthServiceAngel.Api\\AuthServiceAngel.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Informatica\\.nuget\\packages\\efcore.namingconventions\\9.0.0\\efcore.namingconventions.9.0.0.nupkg.sha512",
     "C:\\Users\\Informatica\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
